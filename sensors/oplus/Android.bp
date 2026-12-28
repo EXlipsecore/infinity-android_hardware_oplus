@@ -22,10 +22,7 @@ cc_library_shared {
         "libbase",
         "libhidlbase",
         "libutils",
-    ] + select(soong_config_variable("OPLUS_SENSORS", "ENABLE_FUSIONLIGHT"), {
-        true: ["sensors.oplus.fusionlight"],
-        default: [],
-    }) + select(soong_config_variable("OPLUS_SENSORS", "ENABLE_PEDOMETER_MINUTE"), {
+    ] + select(soong_config_variable("OPLUS_SENSORS", "ENABLE_PEDOMETER_MINUTE"), {
         true: ["sensors.oplus.pedometer_minute"],
         default: [],
     }),

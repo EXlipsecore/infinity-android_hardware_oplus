@@ -330,35 +330,6 @@ aidl_interface {
     ],
 }
 
-aidl_interface {
-    name: "vendor.oplus.hardware.cwb",
-    system_ext_specific: true,
-    odm_available: true,
-    local_include_dir: "aidl",
-    srcs: ["aidl/vendor/oplus/hardware/cwb/*.aidl"],
-    stability: "vintf",
-    owner: "oplus",
-
-    backend: {
-        cpp: {
-            enabled: true,
-        },
-        java: {
-            enabled: false,
-        },
-    },
-    versions_with_info: [
-        {
-            version: "1",
-            imports: [],
-        },
-        {
-            version: "2",
-            imports: [],
-        },
-
-    ],
-}
 
 aidl_interface {
     name: "vendor.oplus.hardware.displaycolorfeature",
@@ -549,30 +520,6 @@ aidl_interface {
     frozen: true,
 }
 
-aidl_interface {
-    name: "vendor.oplus.hardware.oplusSensor",
-    system_ext_specific: true,
-    vendor_available: true,
-    local_include_dir: "aidl",
-    srcs: ["aidl/vendor/oplus/hardware/oplusSensor/*.aidl"],
-    stability: "vintf",
-    owner: "oplus",
-
-    backend: {
-        cpp: {
-            enabled: true,
-        },
-        java: {
-            sdk_version: "module_current",
-        },
-    },
-    versions_with_info: [
-        {
-            version: "1",
-            imports: [],
-        },
-    ],
-}
 
 aidl_interface {
     name: "vendor.oplus.hardware.osense.client",
