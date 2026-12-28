@@ -6,6 +6,8 @@
 (typeattributeset new_objects
   ( new_objects
     horae
+    opluscamera_app
+    opluscamera_app_data_file
     osense_service
     system_fingerprint_prop
     system_oplus_iris_prop
